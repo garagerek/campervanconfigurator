@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#445D5A">
-<title>Campervan configurator · Camperframe</title>
+<title>Campervan Drawer System Configurator · Camperframe</title>
+<meta name="description" content="Design your own campervan drawer system online. Enter your van's dimensions, choose your drawers and see the price straight away. Made to measure in the Netherlands.">
+<link rel="canonical" href="https://campervan.camperframe.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Camperframe">
+<meta property="og:title" content="Campervan Drawer System Configurator · Camperframe">
+<meta property="og:description" content="Design your own campervan drawer system online. Made to measure in the Netherlands.">
+<meta property="og:url" content="https://campervan.camperframe.com/">
 <link rel="icon" href="https://www.camperframe.com/favicon.ico">
 <style>
 :root{--g:#445D5A;--g2:#2F4341;--bg:#F4F6F5;--tx:#16201F;--mu:#5D6E6B;--hh:96px}
@@ -97,7 +104,7 @@ a{color:inherit;text-decoration:none}
   var h = location.hostname.split('.')[0];
   var SOORT = q || (/^wand/.test(h) ? 'wand' : /^camper(?!van)/.test(h) ? 'camper' : 'bus');   // wand…, camper… (niet campervan…), anders (buscamper…, campervan…) de buscamper
   var kc = (location.search.match(/[?&]kc=(KC-[A-Z0-9]{4,8})\b/i) || [])[1];
-  document.title = 'Campervan configurator · Camperframe';
+  document.title = 'Campervan Drawer System Configurator · Camperframe';
     var menu = document.getElementById('menu'), burger = document.getElementById('burger');
   var zet = function (open) { menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); };
   burger.onclick = function () { zet(true); }; document.getElementById('menuX').onclick = function () { zet(false); };
