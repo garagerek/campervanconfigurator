@@ -105,7 +105,7 @@ a{color:inherit;text-decoration:none}
    Direct bestellen: de klant gaat via www.garagerek.nl/_functions/bestel meteen naar de afrekenpagina van de webshop. */
 (function () {
   var SCRIPT = 'https://script.google.com/macros/s/AKfycbx-Pgxt-q_O_9jgBCzmEU_ipLw9PNUi-_c8d_kbeQm-xPlKU3omsOy9iiSCQakiY3TT/exec';
-  var BESTELPAGINA = 'https://www.garagerek.nl/_functions/bestel';   // maakt direct de afrekenpagina (Wix-backend http-functions.js)
+  var BESTELPAGINA = 'https://www.camperframe.com/_functions/bestel';   // afrekenpagina in de webshop van camperframe.com (Wix-backend http-functions.js daar)
   var q = (location.search.match(/[?&]soort=(bus|camper|wand)\b/) || [])[1];
   var h = location.hostname.split('.')[0];
   var SOORT = q || (/^wand/.test(h) ? 'wand' : /^camper(?!van)/.test(h) ? 'camper' : 'bus');   // wand…, camper… (niet campervan…), anders (buscamper…, campervan…) de buscamper
